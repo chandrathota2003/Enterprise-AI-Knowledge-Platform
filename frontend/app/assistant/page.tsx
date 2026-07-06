@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import ChatInput from "../../components/ChatInput";
 import ChatMessage from "../../components/ChatMessage";
+import DocumentPanel from "../../components/DocumentPanel";
 import Sidebar, {
   ChatSession,
 } from "../../components/Sidebar";
@@ -260,6 +261,8 @@ export default function AssistantPage() {
           </div>
         </div>
       </main>
+
+      <DocumentPanel />
     </div>
   );
 }
