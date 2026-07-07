@@ -187,6 +187,15 @@ Backend:
 uvicorn backend.main:app --host 0.0.0.0 --port $PORT
 ```
 
+Render backend settings:
+
+```text
+Build Command: pip install -r requirements.txt
+Start Command: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+```
+
+The embedding model is loaded lazily on the first upload/query so the web service can bind to Render's assigned port quickly.
+
 Frontend:
 - Deploy the `frontend/` directory
 - Set:
